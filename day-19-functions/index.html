@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 19 — Functions | Sharma General Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Sharma General Store</div><span>Billing</span></nav>
+
+  <!-- Demo 1: greet() -->
+  <section class="box">
+    <h2>Demo 1: greet()</h2>
+    <input id="naam" type="text" placeholder="Apna naam likho" value="Rahul">
+    <button id="greetBtn" class="btn">greet() call karo</button>
+    <p id="greetOut" class="out"></p>
+  </section>
+
+  <!-- Demo 2: addGST() -->
+  <section class="box">
+    <h2>Demo 2: addGST()</h2>
+    <input id="price" type="number" value="100" min="0">
+    <button id="gstBtn" class="btn">addGST() call karo</button>
+    <p id="gstOut" class="out"></p>
+    <div class="quick">
+      <button class="chip" data-p="100">Rs 100</button>
+      <button class="chip" data-p="1000">Rs 1000</button>
+      <button class="chip" data-p="499">Rs 499</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

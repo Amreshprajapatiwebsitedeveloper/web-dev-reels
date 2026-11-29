@@ -1,3 +1,3 @@
 # media
 
-Yahan sirf aane wali (queue) reels ke videos rehte hain — jsDelivr ki 50 MB limit ki wajah se post ho chuke videos hata diye jaate hain (GitHub history me mil jayenge).
+Reel videos ab alag `media-dayNN` branches me rehte hain (har branch me sirf ek video) — jsDelivr ki 50 MB limit kabhi nahi aayegi.
