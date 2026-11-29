@@ -21,6 +21,7 @@ Instagram [@amreshprajapatiwebdevloper](https://www.instagram.com/amreshprajapat
 | [15](day-15-hover-transition) | Hover Effects & Transition |
 | [16](day-16-javascript-intro) | JavaScript kya hai? |
 | [17](day-17-variables) | Variables (let / const) |
+| [18](day-18-if-else) | If / Else |
 | Bonus | [Website Checklist](day-02-website-checklist) |
 | Bonus | [Project Agreement Template](day-03-project-agreement) |
 

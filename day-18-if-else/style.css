@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #0d0d0f; color: #f5f5f5; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; background: #ff7a28; color: #111; font-weight: 700; }
+.logo { font-weight: 800; font-size: 1.4rem; }
+.box { max-width: 480px; margin: 32px auto; padding: 26px; background: #1a1922; border: 2px solid #fff; border-radius: 18px; display: flex; flex-direction: column; gap: 14px; }
+.light { display: flex; gap: 16px; padding: 14px; background: #2a2a34; border-radius: 40px; width: fit-content; }
+.dot { width: 56px; height: 56px; border-radius: 50%; background: #3c3c46; border: 3px solid #111; transition: background 0.3s; }
+#red.on { background: #ff4646; box-shadow: 0 0 20px #ff4646; }
+#green.on { background: #22c55e; box-shadow: 0 0 20px #22c55e; }
+.btn { padding: 12px; border: 2px solid #fff; border-radius: 12px; background: #8b5cf6; color: #fff; font-weight: 700; cursor: pointer; }
+.msg { font-size: 1.3rem; font-weight: 800; }
+.free { color: #22c55e; } .paid { color: #ff4646; }
+label { cursor: pointer; }

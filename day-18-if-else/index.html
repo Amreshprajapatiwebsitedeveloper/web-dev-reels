@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 18 — If / Else | Swaad Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Swaad Express</div><span>Your Order</span></nav>
+
+  <!-- Demo 1: traffic signal -->
+  <section class="box">
+    <h2>Demo 1: Traffic Signal</h2>
+    <div class="light"><span id="red" class="dot on"></span><span id="green" class="dot"></span></div>
+    <button id="toggle" class="btn">Signal badlo</button>
+    <p id="signalMsg" class="msg">Ruko!</p>
+  </section>
+
+  <!-- Demo 2: free delivery -->
+  <section class="box">
+    <h2>Demo 2: Free Delivery (Rs 499+)</h2>
+    <label><input type="checkbox" class="item" data-price="199" checked> Paneer Roll — Rs 199</label>
+    <label><input type="checkbox" class="item" data-price="150" checked> Cold Coffee — Rs 150</label>
+    <label><input type="checkbox" class="item" data-price="200"> Chocolate Shake — Rs 200</label>
+    <p>Total: Rs <b id="total">0</b></p>
+    <p id="delivery" class="msg"></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
