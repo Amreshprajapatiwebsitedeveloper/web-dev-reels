@@ -23,6 +23,7 @@ Instagram [@amreshprajapatiwebdevloper](https://www.instagram.com/amreshprajapat
 | [17](day-17-variables) | Variables (let / const) |
 | [18](day-18-if-else) | If / Else |
 | [19](day-19-functions) | Functions |
+| [20](day-20-arrays) | Arrays |
 | Bonus | [Website Checklist](day-02-website-checklist) |
 | Bonus | [Project Agreement Template](day-03-project-agreement) |
 

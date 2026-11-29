@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 20 — Arrays | Gaana Box Playlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Gaana Box</div><span>My Playlist</span></nav>
+
+  <section class="box">
+    <h2>My Playlist <span id="count" class="badge"></span></h2>
+    <ol id="list" start="0"></ol>
+    <div class="row">
+      <input id="song" type="text" placeholder="Naya gaana likho">
+      <button id="add" class="btn">push()</button>
+    </div>
+    <div class="row">
+      <button id="first" class="chip">playlist[0]</button>
+      <button id="last" class="chip">playlist[length - 1]</button>
+    </div>
+    <p id="out" class="out"></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
