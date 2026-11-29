@@ -19,6 +19,7 @@ Instagram [@amreshprajapatiwebdevloper](https://www.instagram.com/amreshprajapat
 | [13](day-13-css-grid) | CSS Grid |
 | [14](day-14-responsive) | Responsive (Media Query) |
 | [15](day-15-hover-transition) | Hover Effects & Transition |
+| [16](day-16-javascript-intro) | JavaScript kya hai? |
 | Bonus | [Website Checklist](day-02-website-checklist) |
 | Bonus | [Project Agreement Template](day-03-project-agreement) |
 
