@@ -20,6 +20,7 @@ Instagram [@amreshprajapatiwebdevloper](https://www.instagram.com/amreshprajapat
 | [14](day-14-responsive) | Responsive (Media Query) |
 | [15](day-15-hover-transition) | Hover Effects & Transition |
 | [16](day-16-javascript-intro) | JavaScript kya hai? |
+| [17](day-17-variables) | Variables (let / const) |
 | Bonus | [Website Checklist](day-02-website-checklist) |
 | Bonus | [Project Agreement Template](day-03-project-agreement) |
 

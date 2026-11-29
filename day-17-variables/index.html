@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 17 — Variables | Kirana Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Kirana Express</div>
+    <div class="cart">Cart <span id="count" class="badge">0</span></div>
+  </nav>
+
+  <h1>Aaj ki Grocery</h1>
+  <section class="items">
+    <div class="item"><h3>Atta 5kg</h3><p>Rs 250</p><button class="add" data-price="250">+ Add</button></div>
+    <div class="item"><h3>Milk 1L</h3><p>Rs 60</p><button class="add" data-price="60">+ Add</button></div>
+    <div class="item"><h3>Kela 1 dozen</h3><p>Rs 50</p><button class="add" data-price="50">+ Add</button></div>
+  </section>
+
+  <section class="bill">
+    <p>Subtotal: Rs <span id="subtotal">0</span></p>
+    <p>GST (<span id="gst"></span>%): Rs <span id="tax">0</span></p>
+    <h2>Total: Rs <span id="total">0</span></h2>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
