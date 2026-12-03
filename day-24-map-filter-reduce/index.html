@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 24 — map, filter, reduce | Food Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">FoodCart</div><span>map • filter • reduce</span></nav>
+
+  <section class="box">
+    <div class="controls">
+      <label class="switch"><input id="vegOnly" type="checkbox"> Veg only <code>filter()</code></label>
+      <label class="switch"><input id="discount" type="checkbox"> 10% off <code>map()</code></label>
+      <label>Max price <input id="max" type="number" placeholder="e.g. 200"></label>
+    </div>
+    <ul id="menu"></ul>
+    <p class="total">Bill <code>reduce()</code>: Rs <span id="bill">0</span></p>
+    <pre id="code"></pre>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
