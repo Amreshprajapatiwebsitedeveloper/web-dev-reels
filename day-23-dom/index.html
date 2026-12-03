@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 23 — DOM | Page ka Remote</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">My Blog</div>
+    <button id="theme" class="toggle">Dark mode</button>
+  </nav>
+
+  <section class="box">
+    <h1 id="title">Welcome!</h1>
+    <div class="row">
+      <input id="newText" type="text" placeholder="Naya heading likho">
+      <button id="setText" class="btn">textContent badlo</button>
+    </div>
+    <div class="row colors">
+      <button class="chip" data-color="#ff2e63">pink</button>
+      <button class="chip" data-color="#00b8f5">cyan</button>
+      <button class="chip" data-color="#22c55e">green</button>
+      <button class="chip" data-color="">reset</button>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>querySelector vs querySelectorAll</h2>
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+    </ul>
+    <div class="row">
+      <button id="one" class="btn">querySelector("li")</button>
+      <button id="all" class="btn">querySelectorAll("li")</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
