@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 26 — localStorage | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">My To-Do</div><span>refresh karke dekho!</span></nav>
+
+  <section class="box">
+    <form id="form" class="row">
+      <input id="task" type="text" placeholder="Naya kaam likho..." autocomplete="off">
+      <button class="btn" type="submit">Add</button>
+    </form>
+    <ul id="list"></ul>
+    <p class="hint">Page refresh karo (F5) — list wahi rahegi 😎</p>
+    <button id="clear" class="btn ghost">Sab clear karo</button>
+  </section>
+
+  <section class="box">
+    <h3>localStorage me kya save hai?</h3>
+    <pre id="raw"></pre>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
