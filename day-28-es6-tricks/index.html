@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 28 — ES6 Tricks | Mini Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">ES6 Cart</div><span>spread • arrow • ${ } • ?.</span></nav>
+
+  <section class="box">
+    <p id="hello" class="hello"></p>
+
+    <form id="form" class="row">
+      <input id="item" type="text" placeholder="Item (jaise: Kela)" required>
+      <input id="price" type="number" min="1" placeholder="₹ Price" required>
+      <button class="btn" type="submit">Add</button>
+    </form>
+
+    <ul id="list" class="list"></ul>
+    <p id="total" class="total"></p>
+
+    <div class="row">
+      <button class="btn alt" id="good">User with address</button>
+      <button class="btn alt" id="bad">User without address</button>
+    </div>
+    <p id="addr" class="addr">?. try karne ke liye button dabao 👆</p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
