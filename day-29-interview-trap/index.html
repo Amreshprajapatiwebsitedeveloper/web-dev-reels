@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 29 — JS Interview Trap | var vs let in setTimeout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">JS Interview Trap</div><span>var + setTimeout</span></nav>
+
+  <section class="box">
+    <pre class="code"><span class="kw" id="kw">var</span> loop:
+for (<b id="kw2">var</b> i = 0; i &lt; 3; i++) {
+  setTimeout(() =&gt; console.log(i), 1000);
+}</pre>
+
+    <p class="q">Output kya aayega? Pehle socho, phir Run dabao 👇</p>
+    <div class="row">
+      <button class="btn" id="runVar">Run with var</button>
+      <button class="btn ok" id="runLet">Run with let</button>
+    </div>
+
+    <div class="console" id="out"><span class="muted">// console output yahan aayega</span></div>
+    <p class="why" id="why"></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
