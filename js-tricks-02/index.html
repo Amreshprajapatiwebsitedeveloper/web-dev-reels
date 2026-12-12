@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 JavaScript Tricks — at(-1), toLocaleString, structuredClone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">JS Tips &amp; Tricks</div><span>tricks.js</span></nav>
+
+  <main class="wrap">
+    <section class="card green">
+      <h2>1. Last element</h2>
+      <code>arr.at(-1)</code>
+      <input id="arr" value="10, 20, 30, 40, 50">
+      <div class="row"><label>index <input id="idx" type="number" value="-1"></label></div>
+      <button id="b1">Run</button>
+      <p class="out" id="o1"></p>
+    </section>
+
+    <section class="card blue">
+      <h2>2. Indian format price</h2>
+      <code>n.toLocaleString("en-IN")</code>
+      <input id="num" type="number" value="150000">
+      <button id="b2">Format</button>
+      <p class="out" id="o2"></p>
+    </section>
+
+    <section class="card pink">
+      <h2>3. Spread vs structuredClone</h2>
+      <code>copy.address.city = "Pune"</code>
+      <div class="row">
+        <button id="b3a" class="bad-btn">{...user} se copy</button>
+        <button id="b3b">structuredClone se copy</button>
+      </div>
+      <p class="out" id="o3"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
