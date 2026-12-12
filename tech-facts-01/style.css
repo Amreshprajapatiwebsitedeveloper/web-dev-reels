@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #07070a; color: #eef0f6; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 28px; background: #eb3446; font-weight: 800; }
+.wrap { max-width: 620px; margin: 26px auto; padding: 0 16px; display: grid; gap: 16px; }
+.bar { display: flex; gap: 10px; }
+.bar input { flex: 1; padding: 14px 18px; border-radius: 40px; border: 2px solid #28c8f0; background: #12141c; color: #fff; font: 18px ui-monospace, monospace; }
+.bar button { padding: 0 22px; border: 0; border-radius: 40px; background: #ffc428; font-weight: 800; cursor: pointer; }
+.steps { list-style: none; display: grid; gap: 10px; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 14px 16px; border-radius: 14px; background: #12141c; border: 2px solid #343a4a; opacity: .45; transition: .25s; }
+.steps li b { font-size: 1.05rem; } .steps li span { color: #8088a0; grid-column: 1; } .steps li em { grid-row: 1 / span 2; grid-column: 2; align-self: center; font: 700 16px ui-monospace, monospace; color: #ffc428; font-style: normal; }
+.steps li.on { opacity: 1; border-color: #28d278; }
+.total { font: 700 22px ui-monospace, monospace; color: #ffc428; text-align: center; min-height: 1.4em; }
+.note { color: #8088a0; font-size: .9rem; text-align: center; }
