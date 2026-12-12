@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 30 — Event Loop Interview Trap | Microtask vs Macrotask</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Event Loop Trap</div><span>Day 30 • Grand Finale</span></nav>
+
+  <section class="box">
+    <pre class="code">console.log(1);
+setTimeout(() =&gt; console.log(2), 0);
+Promise.resolve()
+  .then(() =&gt; console.log(3));
+console.log(4);</pre>
+
+    <label class="q" for="guess">Aapka guess (jaise 1 2 3 4):</label>
+    <div class="row">
+      <input id="guess" type="text" placeholder="1 _ _ _" maxlength="9">
+      <button class="btn" id="run">Run ▶</button>
+    </div>
+
+    <div class="lanes">
+      <div class="lane sync"><b>Sync</b><span id="l-sync"></span></div>
+      <div class="lane micro"><b>Microtask (VIP)</b><span id="l-micro"></span></div>
+      <div class="lane macro"><b>Macrotask</b><span id="l-macro"></span></div>
+    </div>
+
+    <div class="console" id="out"><span class="muted">// console output yahan aayega</span></div>
+    <p class="result" id="result"></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
