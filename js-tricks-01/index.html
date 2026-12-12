@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 JavaScript Tricks — Set, Swap, ?? vs ||</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">JS Tips &amp; Tricks</div><span>tricks.js</span></nav>
+
+  <main class="wrap">
+    <section class="card green">
+      <h2>1. Duplicates hatao</h2>
+      <code>[...new Set(arr)]</code>
+      <input id="arr" value="1, 2, 2, 3, 3, 3">
+      <button id="b1">Run</button>
+      <p class="out" id="o1"></p>
+    </section>
+
+    <section class="card blue">
+      <h2>2. Swap bina temp ke</h2>
+      <code>[a, b] = [b, a]</code>
+      <div class="row"><label>a <input id="a" value="5"></label><label>b <input id="b" value="10"></label></div>
+      <button id="b2">Swap</button>
+      <p class="out" id="o2"></p>
+    </section>
+
+    <section class="card pink">
+      <h2>3. <code>??</code> vs <code>||</code></h2>
+      <select id="val">
+        <option value="0">0</option>
+        <option value="empty">"" (empty string)</option>
+        <option value="null">null</option>
+        <option value="undefined">undefined</option>
+        <option value="5">5</option>
+      </select>
+      <button id="b3">Compare</button>
+      <p class="out" id="o3"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
