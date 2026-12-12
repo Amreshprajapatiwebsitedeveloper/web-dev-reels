@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 JavaScript Tricks — console.table, Array.from, 0.1 + 0.2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">JS Tips &amp; Tricks</div><span>tricks.js</span></nav>
+
+  <main class="wrap">
+    <section class="card green">
+      <h2>1. console.table()</h2>
+      <code>console.table(users)</code>
+      <button id="b1">Run (F12 → Console bhi dekho)</button>
+      <div id="o1"></div>
+    </section>
+
+    <section class="card blue">
+      <h2>2. Ek line me range</h2>
+      <code>Array.from({ length: n }, (_, i) =&gt; i + 1)</code>
+      <div class="row"><label>length <input id="len" type="number" value="5" min="0" max="50"></label></div>
+      <button id="b2">Banao</button>
+      <p class="out" id="o2"></p>
+    </section>
+
+    <section class="card pink">
+      <h2>3. 0.1 + 0.2 === 0.3 ?</h2>
+      <div class="row"><label>a <input id="a" value="0.1"></label><label>b <input id="b" value="0.2"></label></div>
+      <button id="b3">Check</button>
+      <p class="out" id="o3"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
