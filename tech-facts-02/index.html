@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password kaise save hota hai? Hashing + Salt — Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Hashing + Salt</span></nav>
+  <main class="wrap">
+    <label>Password (demo — asli password mat daalo)
+      <input id="pw" value="hello123">
+    </label>
+    <div class="card">
+      <h3>1. Sirf hash (bina salt)</h3>
+      <p class="mono" id="plainHash"></p>
+      <small>Same password = hamesha same hash</small>
+    </div>
+    <div class="card">
+      <h3>2. Salt + hash</h3>
+      <div class="row"><span>Riya salt: <b id="s1"></b></span><span>Aman salt: <b id="s2"></b></span></div>
+      <p class="mono" id="h1"></p>
+      <p class="mono" id="h2"></p>
+      <small>Same password, alag salt = alag hash</small>
+      <button id="newSalt">Naya random salt</button>
+    </div>
+    <div class="card">
+      <h3>3. Login check</h3>
+      <input id="login" placeholder="Login password daalo">
+      <p class="result" id="res"></p>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
