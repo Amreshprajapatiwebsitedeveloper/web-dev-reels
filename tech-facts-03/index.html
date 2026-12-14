@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session + Cookie — website aapko kaise yaad rakhti hai? | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Session + Cookie</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🌐 Browser</h3>
+      <div class="row"><input id="name" value="Riya" placeholder="naam"><button id="login">Login</button><button id="logout" class="alt">Logout</button></div>
+      <div class="row pages"><button data-p="/home">/home</button><button data-p="/cart">/cart</button><button data-p="/orders">/orders</button></div>
+      <p class="mono">🍪 Cookie: <b id="cookie">(koi nahi)</b></p>
+    </section>
+    <section class="card">
+      <h3>🖥️ Server — session store</h3>
+      <ul id="store" class="mono"></ul>
+    </section>
+    <section class="card">
+      <h3>📜 Log</h3>
+      <ol id="log" class="mono"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
