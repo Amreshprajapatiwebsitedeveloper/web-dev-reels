@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password crack time checker | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Password Checker</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🔑 Password type karo (koi asli password mat daalna!)</h3>
+      <input id="pw" value="riya123" spellcheck="false" autocomplete="off">
+      <div class="row samples">
+        <button>riya123</button><button>riya2026</button><button>chai-tiger-pencil-moon</button>
+      </div>
+      <p class="note">Sab kuch aapke browser me hi calculate hota hai — kahin bheja nahi jaata.</p>
+    </section>
+    <section class="card">
+      <h3>⏱️ Brute force crack time</h3>
+      <div class="meter"><div id="fill"></div></div>
+      <p class="big" id="time"></p>
+      <p class="mono" id="math"></p>
+    </section>
+    <section class="card">
+      <h3>💡 Tips</h3>
+      <ul id="tips"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

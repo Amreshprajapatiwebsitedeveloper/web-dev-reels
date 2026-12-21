@@ -1,0 +1,15 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #07070a; color: #eef0f6; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 28px; background: #28d278; color: #07070a; font-weight: 800; }
+.wrap { max-width: 640px; margin: 24px auto; padding: 0 16px; display: grid; gap: 16px; }
+.card { background: #12141c; border: 2px solid #343a4a; border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+h3 { color: #28c8f0; font-size: 1.05rem; }
+input { width: 100%; padding: 12px; border-radius: 10px; border: 2px solid #343a4a; background: #07070a; color: #ffc428; font: 18px ui-monospace, monospace; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.samples button { padding: 8px 10px; border: 0; border-radius: 10px; background: #24283a; color: #eef0f6; font: 13px ui-monospace, monospace; cursor: pointer; }
+.note { color: #80889c; font-size: 13px; }
+.meter { height: 16px; background: #24283a; border-radius: 8px; overflow: hidden; }
+#fill { height: 100%; width: 0; border-radius: 8px; transition: width .3s, background .3s; }
+.big { font-size: 1.6rem; font-weight: 800; }
+.mono { font: 13px/1.7 ui-monospace, monospace; color: #80889c; }
+#tips li { list-style: none; padding: 3px 0; }
