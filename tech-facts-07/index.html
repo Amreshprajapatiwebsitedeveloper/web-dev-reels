@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SQL Injection simulator — kamzor vs safe login | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>SQL Injection Lab</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🔐 Login (nakli database, browser ke andar)</h3>
+      <input id="user" value="admin" spellcheck="false">
+      <input id="pass" value="' OR '1'='1" spellcheck="false">
+      <div class="row">
+        <label><input type="radio" name="mode" value="bad" checked> Kamzor (string jodna)</label>
+        <label><input type="radio" name="mode" value="safe"> Safe (prepared statement)</label>
+      </div>
+      <button id="go">Login</button>
+    </section>
+    <section class="card">
+      <h3>🧾 Database tak jo query gayi</h3>
+      <pre id="sql"></pre>
+    </section>
+    <section class="card">
+      <h3>📤 Result</h3>
+      <p id="res" class="big"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
