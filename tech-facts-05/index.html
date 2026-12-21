@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Link Checker — nakli (phishing) link kaise pehchane? | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Link Checker</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🔗 Link paste karo</h3>
+      <input id="url" value="https://yourbank.in.kyc-update.xyz/login" spellcheck="false">
+      <div class="row samples">
+        <button data-u="https://yourbank.in/login">yourbank.in/login</button>
+        <button data-u="https://yourbank.in.kyc-update.xyz/login">yourbank.in.kyc-update.xyz</button>
+        <button data-u="https://g00gle.com">g00gle.com</button>
+        <button data-u="http://amaz0n.in-offer.top/sale">amaz0n.in-offer.top</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>🔎 Asli website (right se left)</h3>
+      <p class="host" id="host"></p>
+      <p class="domain">Asli domain: <b id="domain"></b></p>
+    </section>
+    <section class="card">
+      <h3>🚩 Red flags</h3>
+      <ul id="flags"></ul>
+      <p id="verdict" class="verdict"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
