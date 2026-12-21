@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incognito mode — kya chhupata hai, kya nahi? | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Incognito Mode</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🕶️ Browser</h3>
+      <div class="row">
+        <label class="mode"><input type="checkbox" id="incog" checked> Incognito mode</label>
+        <button id="login">Login as Riya</button>
+        <button id="close" class="alt">Window band karo</button>
+      </div>
+      <div class="row sites">
+        <button data-s="youtube.com">youtube.com</button>
+        <button data-s="instagram.com">instagram.com</button>
+        <button data-s="flipkart.com">flipkart.com</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>💻 Aapka device — history / cookies</h3>
+      <ul id="device" class="mono"></ul>
+    </section>
+    <section class="card danger">
+      <h3>👀 WiFi admin / ISP — network log</h3>
+      <ul id="net" class="mono"></ul>
+    </section>
+    <section class="card">
+      <h3>🖥️ Website ko kya dikha</h3>
+      <ul id="site" class="mono"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
