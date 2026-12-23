@@ -1,0 +1,15 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #07070a; color: #eef0f6; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 28px; background: #28c8f0; color: #07070a; font-weight: 800; }
+.wrap { max-width: 640px; margin: 24px auto; padding: 0 16px; display: grid; gap: 16px; }
+.card { background: #12141c; border: 2px solid #343a4a; border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.phone { border-color: #28c8f0; } .server { border-color: #28d278; }
+h3 { color: #28c8f0; font-size: 1.05rem; }
+input { width: 100%; padding: 12px; border-radius: 10px; border: 2px solid #343a4a; background: #07070a; color: #ffc428; font: 16px ui-monospace, monospace; }
+.note { color: #80889c; font-size: 13px; }
+.code { font: 800 2rem ui-monospace, monospace; letter-spacing: 4px; text-align: center; color: #28d278; }
+.meter { height: 12px; background: #24283a; border-radius: 6px; overflow: hidden; }
+#fill { height: 100%; background: #ffc428; transition: width .25s linear; }
+.mono { font: 13px/1.7 ui-monospace, monospace; color: #80889c; }
+.big { font-weight: 800; font-size: 1.2rem; color: #28d278; }

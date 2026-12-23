@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live TOTP demo — authenticator app bina internet code kaise banata hai | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Live TOTP</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🔑 Shared secret (QR code me yahi hota hai)</h3>
+      <input id="secret" value="JBSWY3DPEHPK3PXP" spellcheck="false">
+      <p class="note">Demo secret hai — apna asli 2FA secret yahan kabhi mat daalna.</p>
+    </section>
+    <section class="pair">
+      <div class="card phone"><h3>📱 Phone</h3><p class="code" id="c1">------</p></div>
+      <div class="card server"><h3>🖥️ Server</h3><p class="code" id="c2">------</p></div>
+    </section>
+    <section class="card">
+      <div class="meter"><div id="fill"></div></div>
+      <p class="mono" id="info"></p>
+      <p id="match" class="big"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
