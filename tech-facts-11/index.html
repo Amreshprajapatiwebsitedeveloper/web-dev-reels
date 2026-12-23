@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPI payment kaise hota hai? Flow simulator | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>UPI Flow Simulator</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>📱 Pay karo (nakli paise, sirf samajhne ke liye)</h3>
+      <div class="row">
+        <input id="to" value="shop@okbank" spellcheck="false">
+        <input id="amt" type="number" value="500" min="1">
+      </div>
+      <input id="pin" type="password" placeholder="Demo PIN: koi bhi 4 digit (ASLI PIN MAT DAALO)" maxlength="6" inputmode="numeric">
+      <div class="row">
+        <button id="pay">Pay</button>
+        <button id="collect" class="alt">"Rs 2000 receive karo" request</button>
+      </div>
+    </section>
+    <section class="pair">
+      <div class="card"><h3>🏦 Aapka bank</h3><p class="big" id="b1"></p></div>
+      <div class="card"><h3>🏪 Dukaan ka bank</h3><p class="big" id="b2"></p></div>
+    </section>
+    <section class="card">
+      <h3>🛣️ Request ka safar</h3>
+      <ol id="log" class="mono"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
