@@ -7,9 +7,9 @@ function render(mode, text) {
     <p><b>riya:</b> Bahut badhiya post!</p>
     <p><b>anon_user:</b> <span id="c"></span></p>
     <script>
-      document.cookie = "session=a7f3c9e1";                       // nakli login cookie
+      try { document.cookie = "session=a7f3c9e1"; } catch (e) {}  // nakli login cookie (sandbox me cookie band hoti hai)
       function steal(){ parent.postMessage("cookie mili: session=a7f3c9e1", "*"); }
-      const text = ${JSON.stringify(text).replace(/</g, "\\u003c")};   // "<" escape, taaki </script> page na tode
+      const text = ${JSON.stringify(text).replace(/</g, "\\u003c")};   // "<" escape, taaki closing script tag page na tode
       ${mode === "bad"
         ? `document.getElementById("c").innerHTML = text;   // ❌ text HTML ban jaata hai`
         : `document.getElementById("c").textContent = text; // ✅ text sirf text rehta hai`}
