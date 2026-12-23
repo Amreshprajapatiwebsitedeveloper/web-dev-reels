@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browser cache — update ke baad purana kyun dikhta hai? | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Cache Simulator</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🖥️ Server pe file</h3>
+      <p class="big" id="srv"></p>
+      <div class="row"><button id="deploy" class="alt">🚀 Server pe nayi style.css (v2) deploy</button></div>
+    </section>
+    <section class="card">
+      <h3>🌐 Browser</h3>
+      <div class="row">
+        <button id="load">🔄 Normal reload</button>
+        <button id="hard" class="bad">⚡ Hard refresh (Ctrl+Shift+R)</button>
+        <button id="ver" class="alt">🏷️ style.v2.css link</button>
+      </div>
+      <div id="page" class="page">Page abhi khula nahi</div>
+      <pre id="log">—</pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
