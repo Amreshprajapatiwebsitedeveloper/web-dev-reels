@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API kya hai? Live weather API demo | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Live API Demo</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🧑 Aap (app) — order do</h3>
+      <div class="row">
+        <select id="city">
+          <option value="19.08,72.88">Mumbai</option>
+          <option value="28.61,77.21">Delhi</option>
+          <option value="12.97,77.59">Bengaluru</option>
+          <option value="22.57,88.36">Kolkata</option>
+        </select>
+        <button id="go">Request bhejo</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>🛎️ Waiter (API) ko gayi REQUEST</h3>
+      <pre id="req">—</pre>
+    </section>
+    <section class="card">
+      <h3>🍳 Kitchen (server) se aaya RESPONSE — JSON</h3>
+      <pre id="res">—</pre>
+    </section>
+    <section class="card">
+      <h3>📱 App ne dikhaya</h3>
+      <p class="big" id="ui">—</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
