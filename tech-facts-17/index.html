@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git — code ka time machine (mini simulator) | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Git Simulator</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>⌨️ Command chalao</h3>
+      <div class="row">
+        <input id="msg" value="navbar add kiya" style="flex:1">
+        <button id="commit">git commit</button>
+      </div>
+      <div class="row">
+        <button id="branch" class="alt">git checkout -b feature</button>
+        <button id="main" class="alt">git checkout main</button>
+        <button id="merge" class="alt">git merge feature</button>
+        <button id="revert" class="bad">git revert HEAD</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>🕰️ git log --graph</h3>
+      <pre id="log"></pre>
+      <p id="info" class="big"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
