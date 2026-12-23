@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #07070a; color: #eef0f6; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 28px; background: #28c8f0; color: #07070a; font-weight: 800; }
+.wrap { max-width: 640px; margin: 24px auto; padding: 0 16px; display: grid; gap: 16px; }
+.card { background: #12141c; border: 2px solid #343a4a; border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+h3 { color: #28c8f0; font-size: 1.05rem; }
+.disk { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+.b { aspect-ratio: 1; border-radius: 8px; display: grid; place-items: center; font: 11px ui-monospace, monospace; background: #1a1c26; color: #07070a; }
+.b.used { background: #ffc428; } .b.newf { background: #a07cff; }
+.b.ghost { background: #1a1c26; border: 3px solid #ffc428; color: #ffc428; }
+.legend { font-size: 12px; color: #80889c; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.legend span { width: 14px; height: 14px; border-radius: 4px; display: inline-block; }
+.legend .used { background: #ffc428; } .legend .ghost { border: 2px solid #ffc428; } .legend .empty { background: #1a1c26; }
+.mono { font: 14px/1.8 ui-monospace, monospace; } .mono li { list-style: none; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+button { flex: 1 1 30%; padding: 10px; border: 0; border-radius: 10px; background: #28d278; color: #07070a; font-weight: 800; cursor: pointer; }
+button.alt { background: #24283a; color: #eef0f6; }
+.big { font-weight: 800; min-height: 1.4em; }

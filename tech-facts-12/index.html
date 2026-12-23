@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete ki hui file wapas kaise aati hai? Disk simulator | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Disk Simulator</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>💽 Hard disk (32 blocks)</h3>
+      <div id="disk" class="disk"></div>
+      <p class="legend"><span class="used"></span> file ka data <span class="ghost"></span> "khaali" mark, data abhi bhi hai <span class="empty"></span> khaali</p>
+    </section>
+    <section class="card">
+      <h3>📇 Index (file table)</h3>
+      <ul id="index" class="mono"></ul>
+    </section>
+    <section class="card">
+      <div class="row">
+        <button id="save">📷 photo save</button>
+        <button id="del" class="alt">🗑️ delete</button>
+        <button id="new" class="alt">📄 nayi file likho</button>
+        <button id="rec">🔍 recover</button>
+        <button id="wipe" class="alt">🧹 overwrite (wipe)</button>
+      </div>
+      <p id="msg" class="big"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
