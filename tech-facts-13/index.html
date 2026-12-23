@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DDoS kya hai? Server load simulator | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>DDoS Simulator</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>🚦 Traffic (requests / second)</h3>
+      <label>🟢 Asli users: <b id="rv"></b><input id="real" type="range" min="0" max="2000" step="50" value="600"></label>
+      <label>🔴 Botnet (fake): <b id="bv"></b><input id="bots" type="range" min="0" max="50000" step="500" value="20000"></label>
+    </section>
+    <section class="card">
+      <h3>🛡️ Bachav</h3>
+      <label><input type="checkbox" id="fw"> CDN + Firewall (bots ko pehle hi rok do)</label>
+      <label><input type="checkbox" id="rl"> Rate limiting (har IP ki speed limit)</label>
+      <label><input type="checkbox" id="lb"> Load balancer (3 servers)</label>
+    </section>
+    <section class="card">
+      <h3>🖥️ Server</h3>
+      <div class="meter"><div id="fill"></div></div>
+      <p class="mono" id="info"></p>
+      <p class="big" id="status"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
