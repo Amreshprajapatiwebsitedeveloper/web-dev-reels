@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XSS lab — innerHTML vs textContent | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>XSS Lab</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>💬 Comment likho</h3>
+      <input id="msg" value="<img src=x onerror=&quot;steal()&quot;> Nice post!" spellcheck="false">
+      <div class="row">
+        <button data-m="bad" class="bad">Post (innerHTML — kamzor)</button>
+        <button data-m="safe">Post (textContent — safe)</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>📰 Comments (sandbox me)</h3>
+      <iframe id="box" sandbox="allow-scripts" title="comments"></iframe>
+    </section>
+    <section class="card danger">
+      <h3>🕵️ Hacker ko kya mila</h3>
+      <ul id="log" class="mono"><li>(abhi kuch nahi)</li></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
