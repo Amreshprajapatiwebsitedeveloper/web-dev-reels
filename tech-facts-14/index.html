@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Year 2038 problem — live countdown + 32-bit overflow demo | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>Y2K38 Countdown</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>⏱️ Abhi ka Unix time (1 Jan 1970 se seconds)</h3>
+      <p class="big" id="now"></p>
+      <p class="mono" id="bits"></p>
+    </section>
+    <section class="card danger">
+      <h3>💥 32-bit limit tak bacha time</h3>
+      <p class="big red" id="left"></p>
+      <p class="mono">Limit: 2,147,483,647 = 19 Jan 2038, 03:14:07 UTC</p>
+    </section>
+    <section class="card">
+      <h3>🧪 Overflow simulate karo</h3>
+      <div class="row">
+        <button id="sim32" class="bad">32-bit: limit + 1 second</button>
+        <button id="sim64">64-bit: limit + 1 second</button>
+      </div>
+      <pre id="out">—</pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
