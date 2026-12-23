@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR code kaise kaam karta hai? QR inspector | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>QR Inspector</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>✍️ Data likho</h3>
+      <input id="txt" value="https://amreshprajapati.com/">
+      <div class="row">
+        <select id="ec">
+          <option value="L">L — ~7% repair</option>
+          <option value="M">M — ~15% repair</option>
+          <option value="Q">Q — ~25% repair</option>
+          <option value="H" selected>H — ~30% repair</option>
+        </select>
+        <label style="flex:1;display:flex;gap:8px;align-items:center"><input type="checkbox" id="finder"> finder squares highlight</label>
+      </div>
+    </section>
+    <section class="card">
+      <h3>🔳 QR (kisi cell pe hover / tap karo)</h3>
+      <canvas id="cv" width="330" height="330" style="background:#fff;border-radius:10px;justify-self:center;max-width:100%"></canvas>
+      <p class="mono" id="info"></p>
+      <p class="mono" id="cell">cell: —</p>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
