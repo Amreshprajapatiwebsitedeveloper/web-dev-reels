@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTPS taala kya karta hai? WiFi sniffer demo | Tech Facts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar"><div class="logo">Tech Facts</div><span>🔒 HTTPS Demo</span></nav>
+  <main class="wrap">
+    <section class="card">
+      <h3>1️⃣ Login karo (same WiFi pe hacker dekh raha hai 👀)</h3>
+      <input id="user" value="riya@gmail.com">
+      <input id="pass" value="Riya@2026">
+      <div class="row">
+        <button id="http" class="bad">http:// se bhejo</button>
+        <button id="https">https:// 🔒 se bhejo</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>📡 Hacker ki screen (WiFi packet)</h3>
+      <p class="big" id="verdict">Upar se bhejo…</p>
+      <pre id="packet">—</pre>
+    </section>
+    <section class="card">
+      <h3>2️⃣ Taala hai, par website asli hai?</h3>
+      <input id="url" value="https://www.amaz0n-offers.in/login">
+      <div class="row"><button id="check" class="alt">Check karo</button></div>
+      <p class="mono" id="res"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
